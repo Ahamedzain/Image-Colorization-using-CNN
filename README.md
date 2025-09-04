@@ -121,8 +121,8 @@ This project is based on academic research and uses model weights from the origi
 
 ## 📧 Contact
 
-- **GitHub**: [@hashprasheeth](https://github.com/hashprasheeth)
-- **Email**: prashethp1@gmail.com
+- **GitHub**: [@Ahamedzain](https://github.com/Ahamedzain)
+- **Email**: ahamedzain@gmail.com
 
 ## 🙏 Acknowledgements
 
